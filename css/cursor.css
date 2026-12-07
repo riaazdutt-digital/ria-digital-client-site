@@ -1,0 +1,10 @@
+.cur-glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:40;background:radial-gradient(circle,rgba(205,246,106,.55),rgba(205,246,106,0) 65%);mix-blend-mode:multiply;opacity:0;transition:opacity .3s}
+.cur-glow.on{opacity:1}
+.cur-lean{transition:transform .2s ease-out,translate .2s,scale .2s,rotate .2s,color .2s,background-color .2s,background-size .25s,border-color .2s,box-shadow .2s,opacity .2s!important}
+.nav ul a{display:inline-block}
+.nav ul a,.nav .back,.hero-links a,.dx-proofhead a,.cs .all,.nextrow a{--u:var(--orange);background-image:linear-gradient(var(--u),var(--u));background-repeat:no-repeat;background-position:0 100%;background-size:0 2px;padding-bottom:3px;transition:background-size .25s,color .2s}
+.nav ul a:hover,.nav .back:hover,.hero-links a:hover,.dx-proofhead a:hover,.cs .all:hover,.nextrow a:hover,.nav ul a:focus-visible,.hero-links a:focus-visible{background-size:100% 2px}
+.hero-links a.mini{--u:#0A66C2}
+.hero-links a.hero-mail{--u:var(--purple)}
+.photo::after{display:none}
+.talk::before{display:block}
